@@ -31,7 +31,7 @@ npm run dev
 ### Terminal 3 - Stripe Webhook Listener (Only Required When Testing Purchases)
 
 ``` powershell
-stripe listen --forward-to http://127.0.0.1:8000/stripe/webhook
+stripe listen --all-snapshot --forward-to http://127.0.0.1:8000/stripe/webhook
 ```
 
 If the webhook secret changes, update:
